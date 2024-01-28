@@ -72,30 +72,46 @@ Splunk provides options for field-level security, allowing administrators to con
 dashboards are powerful tools for visualizing and presenting data in a meaningful and interactive way. Dashboards help users analyze and monitor data by providing a consolidated view of key metrics, trends, and insights.
 
 1. Purpose of Dashboards:
+
 Data Visualization: Dashboards allow users to create visual representations of data, making it easier to interpret and understand complex information.
-Real-Time Monitoring: Dashboards provide a real-time view of data, allowing users to monitor key performance indicators and respond quickly to changing conditions.
+
+Real-Time Monitoring: Dashboards provide a real-time view of data, allowing users to monitor key performance indicators and respond quickly to changing 
+conditions.
+
 Customization: Users can customize dashboards to display the most relevant information for their specific use cases and roles
 
 2. Components of a Splunk Dashboard:
+
 Panels: Panels are the building blocks of a dashboard. Each panel represents a visual element such as a chart, table, or map.
+
 Searches: Dashboards are driven by searches that retrieve and filter data. Each panel typically includes a search query to fetch the required data.
+
 Visualization Options: Splunk offers various visualization options, including charts (line, bar, pie), tables, gauges, maps, and more.
+
 Time Range Picker: Dashboards often include a time range picker, allowing users to specify the time period for which they want to view data.
 
 3. Creating Dashboards in Splunk:
+
 Search-Based Dashboards: Dashboards are often created based on saved searches. Users can start by creating searches in the Search & Reporting app and then convert them into dashboard panels.
+
 Simple XML or Splunk Dashboard Studio: Dashboards in Splunk can be created using Simple XML or the newer Splunk Dashboard Studio, providing flexibility in design and customization.
 
 4. Design and Layout:
+
 Drag-and-Drop Interface: Splunk's dashboard editors provide a user-friendly interface for designing dashboards. Users can drag and drop panels, resize them, and arrange them to create a visually appealing layout.
+
 Visualization Options: Users can choose from a variety of visualization options for each panel, tailoring the display to the specific needs of the data being presented.
 
 5. Interactivity:
+
 Drilldowns: Dashboards can be configured with drilldown capabilities, allowing users to click on specific data points or elements to get more detailed information.
+
 Dynamic Input Controls: Users can add dynamic input controls to dashboards, enabling them to filter and refine data on the fly.
 
 6. Sharing and Accessibility:
+
 Sharing Dashboards: Splunk dashboards can be shared with others, either by exporting them or by providing direct access through Splunk's web interface.
+
 Access Control: Administrators can set access controls to determine who can view, edit, or create dashboards.
 
 
