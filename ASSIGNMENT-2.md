@@ -34,11 +34,11 @@ There several main functions of splunk enterprise such as:
 
 * Search-Time Extraction:
 
-You can use the extracted fields directly in searches to filter, group, and analyze data. 
+--> You can use the extracted fields directly in searches to filter, group, and analyze data. 
 
 * Index-Time Extraction:
 
-Here we can improve search performance, especially when dealing with large volumes of data.
+--> Here we can improve search performance, especially when dealing with large volumes of data.
 
 **2. Custom Field Extraction:**
 
@@ -46,7 +46,7 @@ Users can define their own custom fields based on specific requirements. This is
 
 * Using Regular Expressions:
 
-Define custom field extractions using regular expressions to match patterns in your data. 
+--> Define custom field extractions using regular expressions to match patterns in your data. 
 
 **3. Field Aliasing:**
 
@@ -148,27 +148,27 @@ Save the scheduling settings and ensure that you enable the schedule.
 
 1. Create a Search for the Alert:
 
-Construct a search query that defines the conditions for triggering the alert. This could involve specific events, thresholds, or patterns in your data.
+--> Construct a search query that defines the conditions for triggering the alert. This could involve specific events, thresholds, or patterns in your data.
 
 2. Save As Alert:
 
-Once you have the search, save it as an alert by clicking on "Save As" and selecting "Alert" as the option.
+--> Once you have the search, save it as an alert by clicking on "Save As" and selecting "Alert" as the option.
 
 3. Configure Alert Settings:
 
-Set up alert settings, including a name, description, severity level, and the conditions that trigger the alert.
+--> Set up alert settings, including a name, description, severity level, and the conditions that trigger the alert.
 
 4. Trigger Actions:
 
-Specify actions to be taken when the alert is triggered. This could include sending emails, running scripts, or executing other predefined actions.
+--> Specify actions to be taken when the alert is triggered. This could include sending emails, running scripts, or executing other predefined actions.
 
 5. Scheduling:
 
-Decide how often the alert search should be run by configuring the schedule. For example, you can set it to run every 15 minutes.
+-->Decide how often the alert search should be run by configuring the schedule. For example, you can set it to run every 15 minutes.
 
 6. Save and Enable the Alert:
 
-Save the alert settings and ensure that the alert is enabled.
+--> Save the alert settings and ensure that the alert is enabled.
 
 
 **Managing Scheduled Reports and Alerts:**
