@@ -60,3 +60,5 @@ Splunk's visualization tools make it easy to create charts, tables, and other vi
 Splunk provides options for field-level security, allowing administrators to control access to specific fields based on user roles.
 
 
+
+
