@@ -42,21 +42,27 @@ Here we can improve search performance, especially when dealing with large volum
 Users can define their own custom fields based on specific requirements. This is often done using field extraction configurations in Splunk's settings.
 
 * Using Regular Expressions:
+
 Define custom field extractions using regular expressions to match patterns in your data. 
 
 3. Field Aliasing:
+
 Splunk allows users to create aliases for fields, making it easier to refer to them in searches or reports.
 
 4. Field Transformation:
+
 Users can apply transformations to fields to modify their values or create new fields based on existing ones.
 
 5. Field Extraction in Searches:
+
 Fields play a crucial role in searches. You can use fields to filter and manipulate data, as well as create meaningful visualizations.
 
 6. Field Visualization:
+
 Splunk's visualization tools make it easy to create charts, tables, and other visual representations of data based on fields.
 
 7. Field-level Security:
+
 Splunk provides options for field-level security, allowing administrators to control access to specific fields based on user roles.
 
 
